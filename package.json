@@ -1,0 +1,18 @@
+﻿{
+  "name": "mells-reversed",
+  "version": "1.0.0",
+  "private": true,
+  "description": "1:1 clone + rebuild of mellstoolskit.my.id (MCHLERN STUDIO asset workspace)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node test/smoke.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "multer": "^2.0.2",
+    "ffmpeg-static": "^5.2.0"
+  }
+}

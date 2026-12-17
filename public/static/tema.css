@@ -1,0 +1,88 @@
+/* Tema warna (data-pal di <html>). Tanpa data-pal = Monokrom (tampilan asli).
+   Tiap tema cukup isi 3 warna gradasi (--a --b --c) + warna dasar terang/gelap (--bgl --bgd). */
+:root[data-pal=lavender]{--a:#a855f7;--b:#f472b6;--c:#818cf8;--bgl:#f4ecff;--bgd:#130b20}
+:root[data-pal=ocean]{--a:#0ea5e9;--b:#22d3ee;--c:#6366f1;--bgl:#e9f3ff;--bgd:#07111e}
+:root[data-pal=mint]{--a:#10b981;--b:#5eead4;--c:#38bdf8;--bgl:#e8faf2;--bgd:#06140f}
+:root[data-pal=sunset]{--a:#f97316;--b:#f43f5e;--c:#fbbf24;--bgl:#fff1e7;--bgd:#170c09}
+
+/* ── warna dasar: gelap ── */
+:root[data-pal]{
+ --bg:var(--bgd);--s1:color-mix(in srgb,var(--a) 7%,color-mix(in srgb,#fff 4%,var(--bgd)));
+ --s2:color-mix(in srgb,var(--a) 10%,color-mix(in srgb,#fff 7%,var(--bgd)));--s3:color-mix(in srgb,var(--a) 14%,color-mix(in srgb,#fff 12%,var(--bgd)));
+ --bd:color-mix(in srgb,var(--a) 22%,color-mix(in srgb,#fff 10%,var(--bgd)));--bd2:color-mix(in srgb,var(--a) 34%,color-mix(in srgb,#fff 14%,var(--bgd)));
+ --fg:color-mix(in srgb,var(--a) 5%,#fbf9ff);--mut:color-mix(in srgb,var(--a) 22%,#a7a3b4);--inv:var(--fg);--onInv:#fff;
+ --dot:color-mix(in srgb,var(--a) 22%,transparent);
+ --pri:linear-gradient(135deg,var(--a),var(--c));--grad:linear-gradient(100deg,var(--b),var(--a) 50%,var(--c));
+ --glow:color-mix(in srgb,var(--a) 26%,transparent);
+ --gl:color-mix(in srgb,var(--a) 9%,rgba(255,255,255,.05));--gl2:color-mix(in srgb,var(--a) 14%,rgba(255,255,255,.08));
+ --gl-bd:color-mix(in srgb,var(--a) 30%,rgba(255,255,255,.12));--gl-hi:rgba(255,255,255,.16);--gl-sh:0 12px 36px rgba(0,0,0,.45);
+ --surf-bd:var(--gl-bd);--flat:color-mix(in srgb,var(--a) 8%,transparent);--flat-bd:var(--gl-bd);
+ --card-top:color-mix(in srgb,var(--a) 16%,transparent);--acc-ink:color-mix(in srgb,var(--a) 45%,#fff)}
+/* ── warna dasar: terang ── */
+:root[data-pal][data-theme=light]{
+ --bg:var(--bgl);--s1:color-mix(in srgb,#fff 78%,var(--bgl));--s2:color-mix(in srgb,#fff 45%,var(--bgl));--s3:color-mix(in srgb,var(--a) 10%,var(--bgl));
+ --bd:color-mix(in srgb,var(--a) 16%,#fff);--bd2:color-mix(in srgb,var(--a) 28%,#fff);
+ --fg:color-mix(in srgb,var(--a) 30%,#140a22);--mut:color-mix(in srgb,var(--a) 28%,#6b6478);--inv:var(--fg);--onInv:#fff;
+ --dot:color-mix(in srgb,var(--a) 20%,transparent);--glow:color-mix(in srgb,var(--a) 20%,transparent);
+ --gl:rgba(255,255,255,.55);--gl2:rgba(255,255,255,.82);--gl-bd:color-mix(in srgb,var(--a) 18%,#fff);--gl-hi:#fff;
+ --gl-sh:0 12px 34px color-mix(in srgb,var(--a) 14%,transparent);--surf-bd:var(--gl-bd);--flat:color-mix(in srgb,var(--a) 6%,transparent);--flat-bd:var(--gl-bd);
+ --card-top:color-mix(in srgb,var(--a) 13%,#fff0);--acc-ink:color-mix(in srgb,var(--a) 70%,#1a0b2e);--sh:0 18px 50px color-mix(in srgb,var(--a) 12%,transparent)}
+
+/* ── latar: cahaya warna + pola titik ── */
+:root[data-pal] body{background:var(--bg)}
+:root[data-pal] body::before{-webkit-mask-image:none;mask-image:none;opacity:1;
+ background:radial-gradient(circle,var(--dot) 1.1px,transparent 1.6px) 0 0/22px 22px,
+  radial-gradient(60vmax 44vmax at 8% -8%,color-mix(in srgb,var(--a) 30%,transparent),transparent 62%),
+  radial-gradient(54vmax 40vmax at 104% 36%,color-mix(in srgb,var(--b) 22%,transparent),transparent 62%),
+  radial-gradient(48vmax 36vmax at 16% 110%,color-mix(in srgb,var(--c) 24%,transparent),transparent 62%)}
+:root[data-pal][data-theme=light] body::before{
+ background:radial-gradient(circle,var(--dot) 1.1px,transparent 1.6px) 0 0/22px 22px,
+  radial-gradient(60vmax 44vmax at 8% -8%,color-mix(in srgb,var(--a) 22%,transparent),transparent 62%),
+  radial-gradient(54vmax 40vmax at 104% 36%,color-mix(in srgb,var(--b) 18%,transparent),transparent 62%),
+  radial-gradient(48vmax 36vmax at 16% 110%,color-mix(in srgb,var(--c) 20%,transparent),transparent 62%)}
+
+/* ── bar atas, menu samping, tab bar HP ── */
+:root[data-pal] .top{background:color-mix(in srgb,var(--bg) 72%,transparent)!important;border-bottom-color:var(--gl-bd)}
+:root[data-pal]:not([data-theme=light]) #nav.side-drawer{background:linear-gradient(180deg,color-mix(in srgb,var(--a) 14%,color-mix(in srgb,#fff 7%,var(--bgd))),color-mix(in srgb,var(--a) 6%,var(--bgd)) 50%,color-mix(in srgb,var(--c) 12%,color-mix(in srgb,#fff 6%,var(--bgd))))!important}
+:root[data-pal][data-theme=light] #nav.side-drawer{background:linear-gradient(180deg,#fff,color-mix(in srgb,var(--a) 5%,#fff) 55%,color-mix(in srgb,var(--c) 8%,#fff))!important}
+:root[data-pal] #nav button[data-go].on{background:color-mix(in srgb,var(--a) 22%,transparent)!important;border-color:color-mix(in srgb,var(--a) 40%,transparent)!important;color:var(--fg)!important;box-shadow:inset 0 1px 0 var(--gl-hi),0 6px 18px color-mix(in srgb,var(--a) 22%,transparent)}
+:root[data-pal][data-theme=light] #nav button[data-go].on{background:color-mix(in srgb,var(--a) 13%,#fff)!important}
+:root[data-pal] #nav button[data-go].on>.i:first-child{color:var(--acc-ink)}
+:root[data-pal] .side-drawer button[data-go].on{background:color-mix(in srgb,var(--a) 22%,transparent);color:var(--fg)}
+:root[data-pal]:not([data-theme=light]) .sb-sw{background:var(--a)}
+:root[data-pal] .sb-bdg.vip{background:var(--grad);color:#fff}
+@media(max-width:1023px){
+ :root[data-pal]:not([data-theme=light]) .tabbar{background:linear-gradient(180deg,color-mix(in srgb,var(--a) 16%,color-mix(in srgb,#fff 9%,var(--bgd))),color-mix(in srgb,var(--a) 8%,color-mix(in srgb,#fff 4%,var(--bgd))))!important}
+ :root[data-pal][data-theme=light] .tabbar{background:color-mix(in srgb,var(--a) 4%,#fff)!important}
+ :root[data-pal] .tb-lens::before{background:color-mix(in srgb,var(--a) 26%,transparent);border-color:color-mix(in srgb,var(--a) 35%,transparent)}
+ :root[data-pal] .tabbar button.on{color:var(--acc-ink)}}
+
+/* ── kartu: kaca dengan kepala berwarna lembut ── */
+:root[data-pal] .card{background:linear-gradient(180deg,var(--card-top),transparent 150px),linear-gradient(145deg,var(--gl2),var(--gl));border-color:var(--gl-bd)}
+:root[data-pal] .hero{background:linear-gradient(120deg,color-mix(in srgb,var(--b) 22%,transparent),color-mix(in srgb,var(--a) 18%,transparent) 50%,color-mix(in srgb,var(--c) 20%,transparent)),var(--s1)!important}
+:root[data-pal] .tile{background:color-mix(in srgb,var(--s1) 86%,transparent)}
+:root[data-pal] .tile .ti{background:color-mix(in srgb,var(--a) 16%,transparent);color:var(--acc-ink)}
+:root[data-pal] .eyebrow{color:var(--acc-ink)}
+
+/* ── tombol & kontrol utama ── */
+:root[data-pal] .btn.pri,:root[data-pal][data-theme=light] .btn.pri{background:var(--pri);color:#fff;border-color:transparent;box-shadow:0 8px 22px color-mix(in srgb,var(--a) 35%,transparent),inset 0 1px 0 rgba(255,255,255,.28)}
+:root[data-pal] .seg button.on,:root[data-pal] .pk.on,:root[data-pal] .chip.ok,:root[data-pal] .chip.big{background:var(--pri)!important;color:#fff!important;border-color:transparent!important}
+:root[data-pal] .sw input:checked+i{background:var(--pri)}
+:root[data-pal] .pbar i{background:var(--grad)}
+:root[data-pal] .pbar.run i{background:var(--grad) 0 0/200% 100%}
+:root[data-pal] #arc{stroke:var(--a)}
+:root[data-pal] input:focus,:root[data-pal] select:focus,:root[data-pal] textarea:focus{border-color:var(--a);box-shadow:0 0 0 4px color-mix(in srgb,var(--a) 20%,transparent)}
+:root[data-pal]{accent-color:var(--a)}
+:root[data-pal] .ms-row input[type=range],:root[data-pal] .ms-chk input,:root[data-pal] .am-chk input{accent-color:var(--a)}
+:root[data-pal] ::selection{background:color-mix(in srgb,var(--a) 35%,transparent)}
+
+/* ── pemilih tema di menu samping ── */
+#nav .sb-pal{flex:none;padding:0 14px 6px}
+#nav .sb-pal .dr-lbl{padding:4px 0 8px!important}
+#nav .sb-pal-l{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+#nav button.sb-dot{all:unset;box-sizing:border-box;flex:none;display:block;width:26px;height:26px;min-height:0;padding:0;margin:0;border-radius:50%;cursor:pointer;background:var(--sw);border:2px solid rgba(255,255,255,.55);box-shadow:0 2px 8px rgba(0,0,0,.25);transition:transform .2s cubic-bezier(.3,1.4,.5,1),box-shadow .2s}
+:root[data-theme=light] #nav button.sb-dot{border-color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.16)}
+#nav button.sb-dot:hover{transform:scale(1.12)}
+#nav button.sb-dot:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+#nav button.sb-dot.on{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--fg)}
+:root.mini #nav .sb-pal{display:none}

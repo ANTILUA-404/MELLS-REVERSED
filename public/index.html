@@ -1,0 +1,1658 @@
+<!DOCTYPE html>
+
+<html lang="id" data-theme="light"><head><meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+
+<meta name="theme-color" content="#f1f0e8"><link rel="icon" href="/static/favicon.png?v=12"><meta name="description" content="MCHLERN STUDIO — Roblox asset workspace."><title>MCHLERN STUDIO — Asset Workspace</title>
+
+<script src="/static/theme.js?v=14"></script><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..800&family=JetBrains+Mono:wght@400..700&display=swap"><link rel="stylesheet" href="/static/style.css?v=13"><link rel="stylesheet" href="/static/glass.css?v=3"><link rel="stylesheet" href="/static/side.css?v=4"><link rel="stylesheet" href="/static/tema.css?v=1"><link rel="stylesheet" href="/static/loader.css?v=1"><script>try{var r=document.documentElement.classList;if(localStorage.getItem("rail")==="1")r.add("rail");if(innerWidth>=1024&&r.contains("rail"))r.add("mini")}catch(e){}</script><script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+
+<style>
+
+#ts-screen {
+
+  position: fixed; inset: 0; z-index: 9999;
+
+  background: #060609;
+
+  display: flex; align-items: center; justify-content: center;
+
+  flex-direction: column; gap: 20px;
+
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+
+}
+
+#ts-screen .ts-logo {
+
+  font-size: 28px; font-weight: 800; letter-spacing: -1px;
+
+  background: linear-gradient(135deg,#fff 0%,#94a3b8 100%);
+
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+
+}
+
+#ts-screen .ts-sub { font-size: 13px; color: #64748b; text-align: center; }
+
+#ts-screen.hide { display: none; }
+
+</style>
+
+<style id="ts-style">
+
+#ts-screen{position:fixed;inset:0;z-index:9999;background:#060609;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:20px;font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+
+#ts-screen .ts-logo{font-size:28px;font-weight:800;letter-spacing:-1px;background:linear-gradient(135deg,#fff,#94a3b8);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+
+#ts-screen .ts-sub{font-size:13px;color:#64748b;text-align:center}
+
+#ts-screen.ts-hidden{display:none}
+
+</style>
+
+
+
+<style id="owner-custom-css">
+
+.owner-table th { padding: 10px 12px; font-weight: 700; font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.5px; }
+
+.owner-table td { padding: 12px; border-bottom: 1px solid rgba(255,255,255,0.05); }
+
+.owner-table tr:hover td { background: rgba(255,255,255,0.02); }
+
+.owner-badge-active { background: rgba(16,185,129,0.15); color: #10b981; border: 1px solid rgba(16,185,129,0.3); border-radius: 999px; padding: 2px 8px; font-size: 11px; font-weight: 700; display: inline-block; }
+
+.owner-badge-expired { background: rgba(239,68,68,0.15); color: #ef4444; border: 1px solid rgba(239,68,68,0.3); border-radius: 999px; padding: 2px 8px; font-size: 11px; font-weight: 700; display: inline-block; }
+
+.owner-seg button { white-space: nowrap; font-size: 12px; padding: 7px 14px; }
+
+</style>
+
+
+
+</head>
+
+<body class="out">
+
+<div id="ts-screen">
+
+  <div class="ts-logo">🛡 MCHLERN STUDIO</div>
+
+  <div class="ts-sub">Memverifikasi keamanan koneksi...</div>
+
+  <div class="cf-turnstile" data-sitekey="0x4AAAAAAGZP2Ve2g-C7uUFG" data-callback="onTurnstileSuccess" data-theme="dark" data-size="normal"></div>
+
+  <div class="ts-sub" style="font-size:11px;opacity:0.5">Protected by Cloudflare Turnstile</div>
+
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+
+<symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1Z"/></symbol>
+
+<symbol id="i-repeat" viewBox="0 0 24 24"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></symbol>
+
+<symbol id="i-key" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6M15.5 7.5l3 3L22 7l-3-3"/></symbol>
+
+<symbol id="i-gem" viewBox="0 0 24 24"><path d="M6 3h12l4 6-10 13L2 9Z"/><path d="M11 3 8 9l4 13 4-13-3-6M2 9h20"/></symbol>
+
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1Z"/><path d="m9 12 2 2 4-4"/></symbol>
+
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+
+<symbol id="i-login" viewBox="0 0 24 24"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="m10 17 5-5-5-5M15 12H3"/></symbol>
+
+<symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5M21 12H9"/></symbol>
+
+<symbol id="i-play" viewBox="0 0 24 24"><path d="m6 3 14 9-14 9Z"/></symbol>
+
+<symbol id="i-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/></symbol>
+
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/></symbol>
+
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5Z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></symbol>
+
+<symbol id="i-paste" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></symbol>
+
+<symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></symbol>
+
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+
+<symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+
+<symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></symbol>
+
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol>
+
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9Z"/><path d="M19 17l.7 1.8L21.5 19.5l-1.8.7L19 22l-.7-1.8-1.8-.7 1.8-.7Z"/></symbol>
+
+<symbol id="i-cart" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></symbol>
+
+<symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+
+<symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></symbol>
+
+<symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94Z"/></symbol>
+
+<symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></symbol>
+
+<symbol id="i-chev" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></symbol>
+
+<symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 2 3 7v10l9 5 9-5V7Z"/><path d="m3 7 9 5 9-5M12 12v10M7.5 4.5l9 5"/></symbol>
+
+<symbol id="i-wa" viewBox="0 0 24 24"><path d="M3 21l1.65-4.9A8.5 8.5 0 1 1 8 19.4Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.3-1.3-2-1-1 .8a3.5 3.5 0 0 1-2-2l.8-1-1-2Z"/></symbol>
+
+</defs></svg>
+
+
+
+<div id="ld" role="status" aria-label="Memuat MCHLERN STUDIO"><div class="ld2-bg"><i class="o1"></i><i class="o2"></i><i class="o3"></i></div><div class="ld2-grid"></div>
+
+ <div class="ld2-c"><div class="ld2-ring"><div class="ld2-core"><div class="ld2-logo"></div></div></div><div class="ld2-name">MCHLERN STUDIO</div>
+
+  <div class="ld2-bar"><div class="ld2-track"><i id="ldb"></i></div><div class="ld2-row"><span id="ldt">MENYIAPKAN</span><span class="ld2-pct"><span id="ldn">0</span>%</span></div></div></div>
+
+ <div class="ld2-foot">ASSET WORKSPACE · ROBLOX TOOLS</div></div>
+
+
+
+<header class="top">
+
+ <button class="nav-toggle" id="navToggle" aria-label="Buka navigasi" aria-expanded="false"><span></span><span></span><span></span></button>
+
+ <button class="brand" data-go="home" aria-label="MCHLERN STUDIO — Beranda"><span class="logo" role="img" aria-hidden="true"></span></button><div class="sp"></div>
+
+ <button class="ib" id="tg" aria-label="Ganti tema"><svg class="i su"><use href="#i-sun"/></svg><svg class="i mo"><use href="#i-moon"/></svg></button>
+
+ <a class="btn signin" id="signin" href="/auth/discord"><span class="sav"><svg class="i"><use href="#i-user"/></svg></span><span>Sign in</span></a>
+
+ <button class="av hide" id="avbtn" aria-label="Akun"></button>
+
+</header>
+
+<div class="menu hide" id="menu"><b id="mName"></b><span class="mut" id="mPlan" style="font-size:13px"></span><button class="btn" id="logout"><svg class="i"><use href="#i-logout"/></svg>Keluar</button></div>
+
+
+
+<div class="own-bar hide" id="ownBar"><span>Mode maintenance aktif · hanya owner yang bisa akses</span><button class="btn sm" data-go="owner">Buka panel</button></div>
+
+<main>
+
+<section id="p-home" class="page">
+
+ <div class="card hero"><div class="hero-logo" aria-hidden="true"></div>
+
+  <div class="wel"><div class="wav" id="wav"><svg class="i"><use href="#i-user"/></svg></div><div><span class="eyebrow">MCHLERN STUDIO</span><b id="hello">Selamat datang</b></div></div>
+
+  <h1 id="heroT" style="margin-top:20px">Spoof asset Roblox, tanpa ribet.</h1>
+
+  <p id="heroP">Sign in dengan Discord untuk membuka semua tools. Tanpa sign in, halaman lain terkunci.</p>
+
+  <a class="btn pri" id="heroBtn" href="/auth/discord"><svg class="i"><use href="#i-login"/></svg>Sign in dengan Discord</a>
+
+ </div>
+
+ <div class="promo-bar hide" id="promoBar"><svg class="i"><use href="#i-spark"/></svg><div><b id="pbT"></b><small id="pbS"></small></div><button class="btn sm" data-go="buy">Lihat paket</button></div>
+
+ <div class="card"><div class="plan"><svg class="ring" viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="none" stroke="var(--s3)" stroke-width="8"/><circle id="arc" cx="50" cy="50" r="42" fill="none" stroke="var(--fg)" stroke-width="8" stroke-linecap="round" stroke-dasharray="264" stroke-dashoffset="264" transform="rotate(-90 50 50)" style="transition:stroke-dashoffset .9s cubic-bezier(.2,.8,.2,1)"/><text id="rt" x="50" y="58" text-anchor="middle" fill="var(--fg)" font-size="24" font-weight="700" font-family="ui-monospace,Menlo,monospace">—</text></svg>
+
+  <div><span class="chip big" id="planPill">TAMU</span><div style="font-weight:700;font-size:18px;margin-top:8px" id="planT">Belum sign in</div><div class="mut" id="planTxt" style="font-size:13.5px">Sign in untuk melihat jatahmu (10x, lalu tunggu 24 jam).</div></div></div></div>
+
+ <div class="stats" id="stats">
+
+  <div class="stat-c"><span class="si"><svg class="i"><use href="#i-eye"/></svg></span><b id="stV">0</b><small>Total pengunjung</small></div>
+
+  <div class="stat-c"><span class="si"><svg class="i"><use href="#i-gem"/></svg></span><b id="stVip">0</b><small>Total VIP</small></div>
+
+  <div class="stat-c"><span class="si"><svg class="i"><use href="#i-clock"/></svg></span><b id="stLim">—</b><small id="stLimT">Sisa limit</small></div>
+
+  <div class="stat-c gl"><span class="si"><svg class="i"><use href="#i-repeat"/></svg></span><b id="stSp">0</b><small>Total spoof global</small></div>
+
+  <div class="stat-c gl"><span class="si"><svg class="i"><use href="#i-up"/></svg></span><b id="stUp">0</b><small>Total upload global</small></div>
+
+ </div>
+
+ <div class="sec-h"><h2>Aksi cepat</h2></div>
+
+ <div class="grid qa">
+
+  <button class="tile" data-go="spoof"><span class="ti"><svg class="i"><use href="#i-repeat"/></svg></span><span><b>Spoof Asset</b><small id="spoofTileSm">Tempel ID atau Auto-Replace Script</small></span></button>
+
+  <button class="tile" data-go="upload"><svg class="i lk"><use href="#i-lock"/></svg><span class="ti"><svg class="i"><use href="#i-music"/></svg></span><span><b>Audio Bypass Stack</b><small>Card stacking &amp; batch YouTube</small></span></button>
+
+  <button class="tile" data-go="grant"><svg class="i lk"><use href="#i-lock"/></svg><span class="ti"><svg class="i"><use href="#i-spark"/></svg></span><span><b>Grant Aset</b><small id="grantTileSm">Izin Animasi &amp; Audio ke game target</small></span></button>
+
+  <button class="tile" data-go="toolbox"><span class="ti"><svg class="i"><use href="#i-box"/></svg></span><span><b>Toolbox PC</b><small>Roblox asset grid ala Shopee</small></span></button>
+
+  <button class="tile" data-go="freeassets"><span class="ti"><svg class="i"><use href="#i-box"/></svg></span><span><b>ASSET MXM</b><small>Koleksi aset gratis siap pakai</small></span></button>
+
+  <button class="tile" data-go="setup"><svg class="i lk"><use href="#i-lock"/></svg><span class="ti"><svg class="i"><use href="#i-key"/></svg></span><span><b>Setup Roblox</b><small id="cfgSmall">API key &amp; target</small></span></button>
+
+  <button class="tile" data-go="buy"><span class="ti"><svg class="i"><use href="#i-cart"/></svg></span><span><b>Buy VIP</b><small id="buySmall">Akses unlimited &amp; DM Owner</small></span></button>
+
+  <button class="tile hide" id="ownTile" data-go="owner"><span class="ti"><svg class="i"><use href="#i-shield"/></svg></span><span><b>Panel Owner</b><small>Beri VIP &amp; member</small></span></button>
+
+ </div>
+
+ <div class="sec-h"><h2>Cara kerja</h2></div>
+
+ <div class="card">
+
+  <div class="stp"><div class="n">01</div><div><b>Sign in</b><div class="mut">Masuk dengan Discord, hanya butuh sekali.</div></div></div>
+
+  <div class="stp"><div class="n">02</div><div><b>Hubungkan Roblox</b><div class="mut">Isi Open Cloud API key dan ID tujuan di Setup.</div></div></div>
+
+  <div class="stp"><div class="n">03</div><div><b>Tempel Asset ID</b><div class="mut">Pantau antrian, lalu salin atau ekspor ID barunya.</div></div></div></div>
+
+</section>
+
+
+
+<section id="p-spoof" class="page hide">
+
+ <div class="ph"><span class="eyebrow">Tool</span><h1>Spoof Asset</h1><p class="mut">Tempel Asset ID, sistem mengunduh lalu mengunggah ulang ke akunmu.</p></div>
+
+
+
+ <div class="card hide" id="spoofLock" style="text-align:center"><div class="lock-ic"><svg class="i"><use href="#i-lock"/></svg></div><b style="font-size:18px">Spoof khusus VIP</b>
+
+  <p class="mut" style="margin:8px 0 16px">Akun gratis hanya bisa memakai fitur Upload (Decal, Audio, Model). Upgrade ke VIP untuk membuka Spoof, termasuk spoof massal unlimited ID sekaligus & auto-replace script.</p>
+
+  <div class="row" style="justify-content:center"><button class="btn pri" data-go="buy"><svg class="i"><use href="#i-gem"/></svg>Beli VIP</button><button class="btn" data-go="upload"><svg class="i"><use href="#i-up"/></svg>Buka Upload</button><button class="btn" data-go="vip">Hubungi owner</button></div></div>
+
+ <div id="spoofBody">
+
+ <div class="card">
+
+  <div class="seg"><button class="on" data-tab="paste"><svg class="i"><use href="#i-paste"/></svg>Tempel Manual</button><button data-tab="file"><svg class="i"><use href="#i-file"/></svg>Dari File</button><button data-tab="script"><svg class="i"><use href="#i-file"/></svg>Auto-Replace Script Lua</button></div>
+
+  <div id="tab-script" class="hide">
+
+   <label class="l" for="luaScriptInput">Teks Script Lua / Luau (hanya ID tipe yang dipilih yang diganti)</label>
+
+   <textarea id="luaScriptInput" class="code-editor-box" spellcheck="false" autocomplete="off" placeholder="-- Tempel script Roblox kamu di sini
+
+local sound = Instance.new('Sound')
+
+sound.SoundId = 'rbxassetid://18435214221'
+
+sound.Parent = workspace
+
+
+
+local decal = Instance.new('Decal')
+
+decal.Texture = 'rbxassetid://142823291'"></textarea>
+
+   
+
+   <div class="mut" style="margin-top:10px;font-size:13px">Mau scan apa?<div role="group" aria-label="Tipe scan" style="display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px"><button class="btn sm" type="button" data-rs="audio">Audio</button><button class="btn sm" type="button" data-rs="dance">Dance / Emote</button></div></div>
+
+<div class="row" style="margin-top:10px">
+
+    <button class="btn pri" id="rsScan" type="button">Scan ID Audio</button>
+
+<button class="btn" id="rsRun" type="button" disabled>Spoof &amp; Ganti ID</button>
+
+<button class="btn" id="rsStop" type="button" disabled>Berhenti</button>
+
+<label class="btn" style="cursor:pointer">Buka File .lua / .luau<input type="file" id="rsFile" accept=".lua,.luau,.txt" hidden></label>
+
+<button class="btn" id="btnSampleScript">Contoh Script</button>
+
+   </div>
+
+   
+
+   <div id="rsInfo" style="margin-top:12px;font-size:13px"></div>
+
+<div id="scriptResultBox" class="hide" style="margin-top:16px">
+
+    <div class="replace-summary-badge" id="replaceBadges"></div>
+
+    <label class="l">Output Script Siap Salin / Unduh</label>
+
+    <textarea id="luaScriptOutput" class="code-editor-box" readonly spellcheck="false"></textarea>
+
+    <div class="row" style="margin-top:10px">
+
+     <button class="btn pri" id="btnCopyReplacedScript"><svg class="i"><use href="#i-copy"/></svg>Salin Script Hasil</button>
+
+     <button class="btn" id="btnDownloadLua"><svg class="i"><use href="#i-down"/></svg>Download .lua</button>
+
+     <button class="btn" id="btnDownloadTxt"><svg class="i"><use href="#i-file"/></svg>Download .txt</button>
+
+    </div>
+
+   </div>
+
+  </div>
+
+  <div id="tab-paste"><label class="l" for="ids">Asset ID · satu per baris</label><textarea id="ids" spellcheck="false" autocomplete="off" placeholder="109471366544125&#10;rbxassetid://12345678"></textarea></div>
+
+  <div id="tab-file" class="hide"><label class="drop" id="drop"><input type="file" id="file" accept=".txt,.csv,.json,.lua,.luau,.rbxm,.rbxmx,.rbxl,.rbxlx,.xml,.md,text/*" hidden><svg class="i"><use href="#i-up"/></svg><b>Pilih file atau seret ke sini</b><small class="mut">TXT, CSV, JSON, Lua, RBXM, RBXMX, RBXL · ID diambil otomatis</small></label><div class="row" style="margin-top:10px;gap:8px;flex-wrap:wrap"><button type="button" class="btn sm" id="scanAudio">🔊 Scan ID Audio</button><button type="button" class="btn sm" id="scanAnim">💃 Scan ID Animasi</button><button type="button" class="btn sm" id="scanDecal">🖼️ Scan ID Decal</button><button type="button" class="btn sm" id="scanAll">📦 Scan Semua ID</button></div><div class="mut" style="margin-top:12px;font-size:13px">Scanner ID dari File<div role="group" aria-label="Scanner ID file" style="display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px"><button class="btn sm pri" type="button" data-fscan="all">Semua ID</button><button class="btn sm" type="button" data-fscan="audio">🎵 Scan ID Audio</button><button class="btn sm" type="button" data-fscan="dance">💃 Scan ID Animasi</button><button class="btn sm" type="button" data-fscan="decal">🖼️ Scan ID Gambar</button><button class="btn sm" type="button" id="fileClearBtn">Bersihkan</button></div><div id="fileScanInfo" class="mut" style="margin-top:6px;font-size:12.5px"></div></div></div>
+
+  <div id="spoofManualControls">
+
+   <div class="sum"><div><small>TOTAL ID</small><b id="sT">0</b></div><div><small>UNIK ID</small><b id="sU">0</b></div><button class="dupb" id="sD" disabled><small>DUPLIKAT</small><b id="sDn">0</b></button></div>
+
+   <div class="note" id="limitNote"></div>
+
+   <label class="l" for="nm">Nama baru · opsional, hanya 1 asset</label><input id="nm" autocomplete="off">
+
+   <label class="sw"><span>Unggah ke akunku</span><input type="checkbox" id="up" checked><i></i></label>
+
+   <div class="row" style="margin-top:16px"><button class="btn pri" id="go"><svg class="i"><use href="#i-play"/></svg>Mulai proses</button><button class="btn" id="stop" disabled><svg class="i"><use href="#i-stop"/></svg>Berhenti</button><button class="btn" id="info"><svg class="i"><use href="#i-eye"/></svg>Cek info</button></div>
+
+  </div>
+
+ </div>
+
+ <div id="spoofManualStatus">
+
+  <div class="card" id="prog"><div class="pl"><span class="dot"></span><span id="pTxt">Siap. Belum ada proses.</span><span class="sp"></span><b class="mono" id="pPct">0%</b></div>
+
+   <div class="pbar" id="pBar"><i></i></div>
+
+   <div class="stat"><span>Total <b id="cT">0</b></span><span>Selesai <b id="cD">0</b></span><span>Gagal <b id="cF">0</b></span><span>Tersisa <b id="cR">0</b></span></div></div>
+
+  <div class="sec-h"><h2>Antrian</h2><div class="row"><button class="btn sm" id="cpAll" disabled><svg class="i"><use href="#i-copy"/></svg>Salin ID baru</button><button class="btn sm" id="exTxt" disabled>TXT</button><button class="btn sm" id="exCsv" disabled>CSV</button><button class="btn sm" id="exJson" disabled>JSON</button><button class="btn sm" id="clrQ"><svg class="i"><use href="#i-trash"/></svg></button></div></div>
+
+  <div id="queue"><div class="empty">Antrian kosong.</div></div>
+
+  <div class="sec-h"><h2>Log proses</h2><button class="btn sm" id="clrL"><svg class="i"><use href="#i-trash"/></svg>Bersihkan</button></div>
+
+  <div class="card log" id="log"></div>
+
+ </div>
+
+ </div>
+
+</section>
+
+
+
+<section id="p-upload" class="page hide">
+
+ <div class="ph"><span class="eyebrow">Tool</span><h1>Upload</h1><p class="mut">Upload Decal, Audio, atau Model (.rbxm) langsung ke akun Roblox-mu. Pakai hanya konten milikmu atau yang kamu punya hak pakainya.</p></div>
+
+ <div class="card">
+
+  <div class="seg"><button class="on" data-ut="audio"><svg class="i"><use href="#i-music"/></svg>Audio</button><button data-ut="decal"><svg class="i"><use href="#i-image"/></svg>Decal</button><button data-ut="model"><svg class="i"><use href="#i-box"/></svg>Model</button></div>
+
+
+
+  <div id="ut-audio">
+
+   <div class="seg"><button class="on" data-as="link"><svg class="i"><use href="#i-link"/></svg>Link YT / TikTok</button><button data-as="file"><svg class="i"><use href="#i-file"/></svg>File Audio</button></div>
+
+   <div id="as-link">
+
+     <label class="l" for="aLink">Tambah Link YouTube / TikTok / Spotify (1 baris = 1 link)</label>
+
+     <div style="display:flex;flex-direction:column;gap:8px;">
+
+       <textarea id="aLink" rows="3" spellcheck="false" placeholder="Tempel 1 atau banyak link (1 baris = 1 link)&#10;https://youtu.be/...&#10;https://www.tiktok.com/..."></textarea>
+
+       <div class="row" style="justify-content:space-between;align-items:center;">
+
+         <span class="mut" style="font-size:12px;">Bisa langsung klik <b>Bypass &amp; Upload Semua</b>, atau klik <b>Fetch &amp; Preview</b> untuk test suara dulu.</span>
+
+         <button class="btn" id="btnAddAudioCard" type="button" style="white-space:nowrap;"><svg class="i"><use href="#i-plus"/></svg>Fetch &amp; Preview</button>
+
+       </div>
+
+     </div>
+
+     
+
+     <div class="audio-stack" id="audioStackContainer">
+
+       <!-- Audio Cards Stacked Downwards -->
+
+     </div>
+
+
+
+     <div id="batchAudioAction" class="hide" style="margin-top:16px;padding:14px;background:var(--surf);border:1px solid var(--surf-bd);border-radius:18px;">
+
+       <div class="row" style="justify-content:space-between;align-items:center;">
+
+         <div>
+
+           <b id="batchAudioCount">0 Lagu dalam antrean</b>
+
+           <div class="mut" style="font-size:12px;">Semua audio akan di-bypass dan diunggah ke Roblox sekaligus.</div>
+
+         </div>
+
+         <button class="btn pri" id="btnUploadAllAudio" type="button"><svg class="i"><use href="#i-play"/></svg>Bypass &amp; Upload Semua ke Roblox</button>
+
+       </div>
+
+       <div class="pbar run hide" id="batchAudioBar" style="margin-top:12px;"><i style="width:100%"></i></div>
+
+     </div>
+
+     <div id="batchAudioResults" class="hide" style="margin-top:14px;padding:14px;background:var(--surf);border:1px solid var(--surf-bd);border-radius:18px;">
+
+       <label class="l">Hasil Bypass Audio (Judul + PlaybackSpeed + ID Roblox)</label>
+
+       <div id="batchAudioList" style="display:flex;flex-direction:column;gap:8px;margin-bottom:12px;"></div>
+
+       <textarea id="batchAudioOutput" class="code-editor-box" readonly style="min-height:120px;"></textarea>
+
+       <div class="row" style="margin-top:10px;">
+
+         <button class="btn pri" id="btnCopyAudioResults"><svg class="i"><use href="#i-copy"/></svg>Salin Semua ID</button>
+
+         <button class="btn" id="btnDownloadAudioTxt"><svg class="i"><use href="#i-down"/></svg>Download .txt</button>
+
+       </div>
+
+     </div>
+
+    </div>
+
+   <div id="as-file" class="hide"><label class="drop" id="aDrop"><input type="file" id="aFile" accept="audio/*,video/mp4,.mp3,.wav,.ogg,.flac,.m4a,.aac,.opus,.webm" hidden><svg class="i"><use href="#i-up"/></svg><b id="aFileName">Pilih file audio atau seret ke sini</b><small class="mut" id="aFileHint">MP3, WAV, OGG, FLAC, M4A</small></label></div>
+
+
+
+   <label class="sw"><span>Percepat audio (untuk PlaybackSpeed)</span><input type="checkbox" id="aConv" checked><i></i></label>
+
+   <div id="aSpeedBox">
+
+    <label class="l">PlaybackSpeed di script Roblox</label>
+
+    <div class="row" id="aPicks"></div>
+
+    <input id="aSpd" inputmode="decimal" value="0.43" autocomplete="off" style="margin-top:10px" aria-label="PlaybackSpeed kustom">
+
+    <div class="note" id="aHint"></div>
+
+   </div>
+
+   <div id="aFileActions" class="hide">
+
+    <label class="l" for="aName">Nama asset · opsional</label><input id="aName" autocomplete="off" maxlength="50">
+
+    <div class="row" style="margin-top:16px"><button class="btn pri" id="aGo"><svg class="i"><use href="#i-play"/></svg>Proses audio</button></div>
+
+    <div class="pbar run hide" id="aBar" style="margin-top:14px"><i style="width:100%"></i></div>
+
+    <div class="msg" id="aMsg"></div>
+
+   </div>
+
+
+
+   <div id="aRes" class="hide">
+
+    <div class="l">Hasil</div>
+
+    <div class="qn" id="aInfo"></div>
+
+    <audio id="aPlayer" controls preload="metadata" style="width:100%;margin-top:10px"></audio>
+
+    <div class="note" id="aPrevNote"></div>
+
+    <div class="row" style="margin-top:12px"><a class="btn" id="aDl" href="#"><svg class="i"><use href="#i-down"/></svg>Unduh MP3</a><button class="btn pri" id="aSend"><svg class="i"><use href="#i-up"/></svg>Upload ke Roblox</button></div>
+
+    <div id="aDone" class="hide" style="margin-top:14px"><div class="l">Berhasil diupload</div><div class="qr"><code id="aId"></code><button class="btn sm" id="aCpId"><svg class="i"><use href="#i-copy"/></svg>Salin ID</button></div>
+
+     <div class="l">Script contoh</div><pre class="snip" id="aSnip"></pre><button class="btn sm" id="aCpSnip"><svg class="i"><use href="#i-copy"/></svg>Salin script</button></div>
+
+   </div>
+
+  </div>
+
+
+
+  <div id="ut-decal" class="hide">
+
+   <label class="drop" id="dDrop"><input type="file" id="dFile" accept="image/png,image/jpeg,image/bmp,.png,.jpg,.jpeg,.bmp" hidden><svg class="i"><use href="#i-image"/></svg><b id="dFileName">Pilih gambar atau seret ke sini</b><small class="mut">PNG, JPG, atau BMP</small></label>
+
+   <div class="prev hide" id="dPrevBox"><img id="dPrev" alt="Pratinjau"></div>
+
+   <label class="l" for="dName">Nama decal · opsional</label><input id="dName" autocomplete="off" maxlength="50">
+
+   <div class="row" style="margin-top:16px"><button class="btn pri" id="dGo"><svg class="i"><use href="#i-up"/></svg>Upload Decal</button></div>
+
+   <div class="pbar run hide" id="dBar" style="margin-top:14px"><i style="width:100%"></i></div>
+
+   <div class="msg" id="dMsg"></div>
+
+   <div id="dDone" class="hide"><div class="l">Berhasil diupload</div><div class="qr"><code id="dId"></code><button class="btn sm" id="dCpId"><svg class="i"><use href="#i-copy"/></svg>Salin ID</button><button class="btn sm" id="dCpUri">rbxassetid://</button></div></div>
+
+  </div>
+
+  <div id="ut-model" class="hide">
+
+   <label class="drop" id="mDrop"><input type="file" id="mFile" accept=".rbxm,.rbxmx" hidden><svg class="i"><use href="#i-box"/></svg><b id="mFileName">Pilih file .rbxm atau seret ke sini</b><small class="mut" id="mFileHint">Model dari Roblox Studio · maks 20 MB</small></label>
+
+   <label class="l" for="mdName">Nama model · opsional</label><input id="mdName" autocomplete="off" maxlength="50">
+
+   <div class="row" style="margin-top:16px"><button class="btn pri" id="mGo"><svg class="i"><use href="#i-up"/></svg>Upload Model</button></div>
+
+   <div class="pbar run hide" id="mBar" style="margin-top:14px"><i style="width:100%"></i></div>
+
+   <div class="msg" id="mMsg"></div>
+
+   <div class="note">Pakai file .rbxm yang diexport langsung dari Roblox Studio (klik kanan model → Save to File). File yang diedit di luar Studio bisa gagal diupload atau tidak berfungsi.</div>
+
+   <div id="mDone" class="hide" style="margin-top:14px"><div class="l">Berhasil diupload</div><div class="qr"><code id="mId"></code><button class="btn sm" id="mCpId"><svg class="i"><use href="#i-copy"/></svg>Salin ID</button><button class="btn sm" id="mCpUri">rbxassetid://</button></div>
+
+    <div class="l">Script contoh (server)</div><pre class="snip" id="mSnip"></pre><button class="btn sm" id="mCpSnip"><svg class="i"><use href="#i-copy"/></svg>Salin script</button>
+
+    <div class="note">Supaya bisa di-load lewat InsertService di game, model biasanya harus dimiliki akun/grup yang sama dengan pemilik game.</div></div>
+
+  </div>
+
+ </div>
+
+ <div class="note" id="upNote"></div>
+
+</section>
+
+
+
+
+
+<section id="p-history" class="page hide">
+
+ <div class="ph"><span class="eyebrow">Riwayat Akun</span><h1>History Upload</h1><p class="mut">Semua hasil upload &amp; bypass audio tersimpan otomatis di akunmu — bisa disalin atau diunduh .txt kapan saja.</p></div>
+
+ <div class="row" style="justify-content:space-between;align-items:center;margin-bottom:14px;">
+
+  <span class="mut" id="historyCount" style="font-size:13px;">Memuat riwayat...</span>
+
+  <button class="btn sm" id="btnRefreshHistory" type="button"><svg class="i"><use href="#i-repeat"/></svg>Muat ulang</button>
+
+ </div>
+
+ <div id="historyList" style="display:flex;flex-direction:column;gap:14px;"></div>
+
+</section>
+
+
+
+<section id="p-grant" class="page hide">
+
+ <div class="ph">
+
+  <span class="eyebrow">Roblox Open Cloud</span>
+
+  <h1>Grant Animasi &amp; Audio</h1>
+
+  <p class="mut">Buka izin akses (Asset Permissions) audio atau animasi agar dapat diputar di Universe/Place game lain tanpa terkena error permission Roblox.</p>
+
+ </div>
+
+
+
+ <div class="card hide" id="grantLock" style="text-align:center"><div class="lock-ic"><svg class="i"><use href="#i-lock"/></svg></div><b style="font-size:18px">Grant Permission Khusus VIP</b>
+
+  <p class="mut" style="margin:8px 0 16px">Fitur membuka izin permission Animasi &amp; Audio ke game target Roblox khusus untuk member VIP. Upgrade ke VIP untuk akses fitur ini tanpa batas.</p>
+
+  <div class="row" style="justify-content:center"><button class="btn pri" data-go="buy"><svg class="i"><use href="#i-gem"/></svg>Beli VIP</button><button class="btn" data-go="vip">Hubungi Owner</button></div></div>
+
+
+
+ <div id="grantContent">
+
+  <div class="card"><details class="guide" open><summary>Panduan: Cara Kerja &amp; Syarat Grant Permission</summary>
+
+   <ol>
+
+    <li><b>Fungsi Utama:</b> Roblox mewajibkan aset Audio dan Animasi memiliki izin "Use" jika ingin dimainkan di Place / Universe game lain. Fitur ini menyuntikkan izin permission resmi via API Roblox Open Cloud.</li>
+
+    <li><b>Syarat Setup API Key:</b> Pastikan API Key di menu <b>Setup Roblox</b> sudah memiliki izin <b>Asset Permissions</b> ➔ <b>Write</b> dan <b>Accepted IP Addresses</b> disetel ke <code>0.0.0.0/0</code>.</li>
+
+    <li><b>Group vs Akun Pribadi:</b> Jika lagu atau animasi berada di dalam Group Roblox, API Key harus dibuat dari dalam Creator Hub Group tersebut (bukan akun pribadi).</li>
+
+    <li><b>Game Target:</b> Masukkan Link Game Roblox (contoh: <code>https://www.roblox.com/games/4924922222/Judul</code>) atau Place ID (contoh: <code>4924922222</code>). Sistem otomatis mendeteksi Universe ID game tersebut.</li>
+
+    <li><b>Multi Asset ID:</b> Tempel satu atau banyak Asset ID (pisahkan dengan baris baru, spasi, atau koma). Sistem akan memproses grant per batch (50 ID sekaligus).</li>
+
+   </ol>
+
+   <div class="note">Catatan: Pastikan aset audio/animasi tersebut di-upload oleh akun atau group yang sesuai dengan API Key yang kamu hubungkan di Setup.</div>
+
+  </details></div>
+
+
+
+  <div class="card">
+
+   <div class="seg" id="grTypeSeg" style="margin-bottom:16px">
+
+    <button type="button" class="on" data-type="audio"><svg class="i"><use href="#i-music"/></svg>Audio (Musik / SFX)</button>
+
+    <button type="button" data-type="animation"><svg class="i"><use href="#i-spark"/></svg>Animasi (Emote / Dance)</button>
+
+   </div>
+
+
+
+   <label class="l" for="grGame">Game Target (Place ID / Link Game Roblox)</label>
+
+   <input id="grGame" autocomplete="off" spellcheck="false" placeholder="Contoh: https://roblox.com/games/4924922222 atau 4924922222">
+
+   <label class="l" for="grCommunity" style="margin-top:14px">Komunitas Target (ID / Link Komunitas — Opsional)</label>
+
+   <input id="grCommunity" autocomplete="off" spellcheck="false" placeholder="Contoh: https://www.roblox.com/communities/12345678 atau 12345678">
+
+
+
+   <label class="l" for="grIds" style="margin-top:14px">Asset ID (Audio / Animasi)</label>
+
+   <textarea id="grIds" rows="5" spellcheck="false" placeholder="Tempel Asset ID di sini...&#10;Contoh:&#10;1234567890&#10;9876543210&#10;Atau pisahkan dengan koma"></textarea>
+
+
+
+   <div class="row" style="margin-top:16px">
+
+    <button class="btn pri" id="grGo"><svg class="i"><use href="#i-spark"/></svg>Buka Izin (Grant Permission)</button>
+
+    <button class="btn" id="grClear">Bersihkan</button>
+
+   </div>
+
+
+
+   <div class="pbar run hide" id="grBar" style="margin-top:14px"><i style="width:100%"></i></div>
+
+   <div class="msg" id="grMsg"></div>
+
+
+
+   <div id="grRes" class="hide" style="margin-top:16px">
+
+    <div class="l">Hasil Grant Permission</div>
+
+    <div class="card" style="background:var(--s1);border:1px solid var(--bdr);">
+
+     <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+
+      <div><b id="grResGame" style="font-size:16px;">—</b><div class="mut" id="grResSub" style="font-size:13px;">—</div></div>
+
+      <span class="chip" id="grResBadge" style="background:#10b98122;color:#10b981;border-color:#10b98155;">Sukses</span>
+
+     </div>
+
+     <div class="qn" id="grResDetail"></div>
+
+     <div style="margin-top:10px;"><label class="l">ID yang Berhasil Diberi Izin:</label><pre class="snip" id="grResIds" style="max-height:150px;overflow-y:auto;"></pre></div>
+
+    </div>
+
+   </div>
+
+  </div>
+
+ </div>
+
+</section>
+
+
+
+<section id="p-setup" class="page hide">
+
+ <div class="ph"><span class="eyebrow">Akun</span><h1>Setup Roblox</h1><p class="mut">API key disimpan terenkripsi dan hanya dipakai untuk mengunggah asset milikmu.</p></div>
+
+ <div class="card"><details class="guide" open><summary>Panduan: cara dapat API key &amp; Target ID</summary>
+
+  <ol>
+
+   <li>Login Roblox, buka <a href="https://create.roblox.com/dashboard/credentials" target="_blank" rel="noopener noreferrer">create.roblox.com/dashboard/credentials</a> (Creator Hub → Open Cloud → API Keys).</li>
+
+   <li>Klik <b>Create API Key</b>, beri nama bebas (mis. <i>MCHLERN STUDIO</i>).</li>
+
+   <li>Di <b>Access Permissions</b> klik <b>Add API System</b>, pilih <b>Assets</b>. Tambahkan operasi <b>Read</b> dan <b>Write</b> (keduanya dicentang). Untuk Upload audio &amp; decal, izin ini wajib.</li>
+
+   <li>Di <b>Accepted IP Addresses</b> isi IP VPS-mu, atau <code>0.0.0.0/0</code> agar semua IP diizinkan. Atur <b>Expiration</b> sesuai kebutuhan.</li>
+
+   <li>Klik <b>Save &amp; Generate Key</b>, lalu <b>salin key-nya sekarang</b> (hanya muncul sekali) dan tempel di kolom API key di bawah.</li>
+
+   <li><b>Target ID · User:</b> angka di URL profilmu, <code>roblox.com/users/<u>ANGKA</u>/profile</code>. API key harus dibuat oleh akun yang sama dengan Target ID ini.</li>
+
+   <li><b>Target ID · Group:</b> angka di URL grup, <code>roblox.com/communities/<u>ANGKA</u>/…</code>. Pilih tipe <b>Group</b>; akun pembuat key harus punya izin kelola asset di grup itu.</li>
+
+   <li>Klik <b>Simpan</b>. Key disimpan terenkripsi dan tidak ditampilkan lagi.</li>
+
+  </ol>
+
+  <div class="note">Catatan: Roblox bisa meminta verifikasi akun untuk upload audio dan menerapkan batas upload per bulan. Tiap upload sukses dihitung 1x jatah harian (paket gratis).</div>
+
+ </details></div>
+
+ <div class="card"><div class="rp hide" id="rpBox" aria-live="polite"></div><div class="mut" id="cfgNow" style="margin-bottom:4px"></div>
+
+  <label class="l" for="ak">Open Cloud API key · Assets: Read &amp; Write</label><input id="ak" type="password" autocomplete="off">
+
+  <label class="l" for="ti">Target ID · User / Group</label><input id="ti" inputmode="numeric" autocomplete="off">
+
+  <label class="l" for="tt">Tipe</label><select id="tt"><option value="user">User (akun pribadi)</option><option value="group">Group</option></select>
+
+  <div class="row" style="margin-top:16px"><button class="btn pri" id="save">Simpan</button><button class="btn" id="rst">Hapus</button></div><div class="msg" id="cmsg"></div></div>
+
+</section>
+
+
+
+<section id="p-vip" class="page hide">
+
+ <div class="ph"><span class="eyebrow">Upgrade</span><h1>VIP</h1><p class="mut">Tanpa batas harian dan spoof massal unlimited ID & auto-replace script sekali proses. Tidak perlu kode: hubungi owner lewat WhatsApp, owner mengaktifkan VIP langsung ke akun Discord-mu. Lihat harga di <a href="#buy" data-go="buy" style="color:var(--fg)">Buy VIP</a>.</p></div>
+
+ <div class="card"><div class="pl" style="margin:0 0 4px"><span class="chip big" id="vipPill">FREE</span><span class="mut" id="vipTxt"></span></div>
+
+  <label class="l">Discord ID kamu</label>
+
+  <div class="qr"><code id="vId">—</code><button class="btn sm" id="vCp"><svg class="i"><use href="#i-copy"/></svg>Salin ID</button></div>
+
+  <a class="btn wa blk" id="vWa" href="#" target="_blank" rel="noopener" style="margin-top:14px"><svg class="i"><use href="#i-wa"/></svg>Hubungi Owner di Discord DM</a>
+
+  <div class="note">Pesan Discord sudah terisi nama dan Discord ID-mu, jadi owner tinggal memberi akses. Setelah owner konfirmasi, ketuk tombol di bawah untuk memperbarui status.</div>
+
+  <button class="btn blk" id="vRef" style="margin-top:12px"><svg class="i"><use href="#i-repeat"/></svg>Cek status VIP</button></div>
+
+</section>
+
+
+
+<section id="p-buy" class="page hide">
+
+ <div class="ph"><span class="eyebrow">Upgrade</span><h1>Buy VIP</h1><p class="mut">Tanpa limit, spoof massal unlimited ID. Pilih paket, bayar lewat QRIS, lalu kirim bukti TF ke Owner.</p></div>
+
+ <div class="promo-bar hide" id="buyPromo"><svg class="i"><use href="#i-spark"/></svg><div><b id="bpT"></b><small id="bpS"></small></div></div>
+
+ <div class="plans" id="plans"></div>
+
+ <div class="card buy">
+
+  <div class="bstep"><span class="n">1</span><div><b>Pilih paket</b><small class="mut" id="bSel">Belum dipilih.</small></div></div>
+
+  <div class="bstep"><span class="n">2</span><div><b>Scan &amp; bayar QRIS</b><small class="mut">Nominal sesuai paket. Bisa dibayar lewat e-wallet atau m-banking apa saja.</small></div></div>
+
+  <div class="qbox"><a href="/static/qris.jpg?v=2" id="qrisLink" target="_blank" rel="noopener"><img id="qrisImg" data-src="/static/qris.jpg?v=2" alt="QRIS MCHLERN STUDIO Store" loading="eager"></a>
+
+    <div class="qamt"><small>TOTAL BAYAR</small><b id="bAmt">—</b></div>
+
+    <a class="btn sm" id="qrisDl" href="/static/qris.jpg?v=2" download="QRIS-MCHLERN STUDIO.jpg"><svg class="i"><use href="#i-down"/></svg>Unduh QRIS</a></div>
+
+  <div class="bstep"><span class="n">3</span><div><b>Upload bukti pembayaran</b><small class="mut">Pilih paket di atas, lampirkan screenshot bukti transfer QRIS di bawah, lalu klik Kirim Bukti TF ke Owner. Bukti &amp; paketmu akan langsung diteruskan ke Owner.</small></div></div>
+
+  <label class="drop" id="bProofDrop" style="margin:10px 0"><svg class="i"><use href="#i-image"/></svg><b id="bProofName">Pilih atau tarik foto bukti transfer</b><small class="mut">PNG, JPG, WEBP · maks 8 MB</small><input type="file" id="bProofFile" accept="image/*" hidden></label>
+
+  <div id="bProofPrevBox" class="hide" style="text-align:center;margin-bottom:10px"><img id="bProofPrev" alt="Preview bukti TF" style="max-height:220px;border-radius:12px;border:1px solid var(--bd)"></div>
+
+  <button class="btn pri blk" id="bSubmitProof" type="button"><svg class="i"><use href="#i-up"/></svg>Kirim Bukti TF ke Owner</button>
+
+  <div class="msg" id="bProofMsg" style="margin-top:8px"></div>
+
+  <a class="btn sm hide" id="bWa" href="#" target="_blank" rel="noopener">Chat Manual</a>
+
+  <div class="row" style="margin-top:10px"><button class="btn sm" id="bCopy"><svg class="i"><use href="#i-copy"/></svg>Salin ID Discord</button><span class="mut" style="font-size:12.5px">VIP aktif otomatis sesuai durasi paket setelah di-ACC owner.</span></div>
+
+ </div>
+
+</section>
+
+
+
+<section id="p-owner" class="page hide">
+
+ <div class="ph">
+
+  <span class="eyebrow">Owner Control Center</span>
+
+  <h1>Panel Kontrol Owner</h1>
+
+  <p class="mut">Kelola Member VIP, QRIS Web, Pesan Otomatis Bot, Broadcast Discord, dan Luau Obfuscator.</p>
+
+ </div>
+
+
+
+ <!-- Sub Navigation Tabs -->
+
+ <div class="card" style="padding: 6px; margin-bottom: 20px;">
+
+  <div class="seg owner-seg" id="admOwnerSeg" style="display:flex; flex-wrap:wrap; gap:6px;">
+
+   <button type="button" class="on" data-otab="vips"><svg class="i"><use href="#i-gem"/></svg>Member VIP</button>
+
+<button type="button" data-otab="prices"><svg class="i"><use href="#i-cart"/></svg>Harga VIP</button>
+
+   <button type="button" data-otab="qris"><svg class="i"><use href="#i-image"/></svg>Ganti QRIS</button>
+
+   <button type="button" data-otab="verifybanner"><svg class="i"><use href="#i-image"/></svg>Banner Bot</button>
+
+   <button type="button" data-otab="reminder"><svg class="i"><use href="#i-paste"/></svg>Pesan Bot (Sticky)</button>
+
+   <button type="button" data-otab="broadcast"><svg class="i"><use href="#i-eye"/></svg>Broadcast #announcement</button>
+
+   <button type="button" data-otab="changelog"><svg class="i"><use href="#i-repeat"/></svg>Update Log</button>
+
+   <button type="button" data-otab="lua"><svg class="i"><use href="#i-shield"/></svg>Lua Obfuscator</button>
+
+   <button type="button" data-otab="freeassets"><svg class="i"><use href="#i-box"/></svg>ASSET MXM</button>
+
+   <button type="button" data-otab="servers"><svg class="i"><use href="#i-eye"/></svg>Server Bot</button>
+
+   <button type="button" data-otab="dcchat"><svg class="i"><use href="#i-paste"/></svg>Chat Bot DC</button>
+
+  </div>
+
+ </div>
+
+
+
+ <!-- TAB 1: MEMBER VIP -->
+
+ <div id="otab-vips" class="owner-panel">
+
+  <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 16px;">
+
+   <div class="card" style="padding: 16px; text-align: center;">
+
+    <div class="mut" style="font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Total Member VIP</div>
+
+    <div id="admVipStatTotal" style="font-size: 26px; font-weight: 800; color: var(--ink, #111); margin-top: 4px;">0</div>
+
+   </div>
+
+   <div class="card" style="padding: 16px; text-align: center;">
+
+    <div class="mut" style="font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">VIP Aktif Sekarang</div>
+
+    <div id="admVipStatActive" style="font-size: 26px; font-weight: 800; color: #10b981; margin-top: 4px;">0</div>
+
+   </div>
+
+  </div>
+
+
+
+  <div class="card" style="margin-bottom: 16px;">
+
+   <div class="l" style="margin-top:0">👑 Beri / Perpanjang VIP Manual</div>
+
+   <div style="margin-top: 10px;">
+    <label class="l" for="admVipInputId">Discord User ID</label>
+    <input id="admVipInputId" inputmode="numeric" placeholder="Contoh: 1309112913331748915 (Username dibaca otomatis dari Discord)" autocomplete="off" spellcheck="false">
+   </div>
+
+   <label class="l" style="margin-top: 12px;">Pilih Durasi VIP</label>
+
+   <input id="admVipDaysVal" type="hidden" value="30">
+
+   <div class="seg dur" id="admVipDaysSeg" style="display:flex; flex-wrap:wrap; gap:6px;">
+
+    <button type="button" data-d="3">3 hari</button>
+
+    <button type="button" data-d="7">1 minggu</button>
+
+    <button type="button" class="on" data-d="30">1 bulan</button>
+
+    <button type="button" data-d="60">2 bulan</button>
+
+    <button type="button" data-d="365">1 tahun</button>
+
+    <button type="button" data-d="9999">Unlimited</button>
+
+<button type="button" data-d="custom">Custom</button>
+
+   </div>
+
+<div id="admVipCustom" class="hide" style="margin-top:10px; max-width:240px;"><label class="l" for="admVipCustomDays">Jumlah hari</label><input id="admVipCustomDays" inputmode="numeric" placeholder="Contoh: 15" autocomplete="off"></div>
+
+   <div class="row" style="margin-top:14px; gap:8px;">
+
+    <button class="btn pri" id="btnAdmVipSubmit"><svg class="i"><use href="#i-gem"/></svg>Tambah VIP</button>
+
+    <button class="btn" id="btnAdmVipReload">↺ Refresh</button>
+
+   </div>
+
+   <div class="msg" id="admVipAddMsg"></div>
+
+  </div>
+
+
+
+  <div class="card">
+
+   <div class="row" style="justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+
+    <div class="l" style="margin:0">📋 Daftar Member VIP Aktif</div>
+
+    <input id="admVipFilter" placeholder="Cari nama atau Discord ID..." autocomplete="off" spellcheck="false" style="max-width:280px; padding:8px 14px; font-size:13px;">
+
+   </div>
+
+   <div style="overflow-x:auto;">
+
+    <table class="owner-table" style="width:100%; border-collapse:collapse; font-size:13px;">
+
+     <thead>
+
+      <tr style="border-bottom:1px solid rgba(255,255,255,0.08); text-align:left; color:var(--muted);">
+
+       <th style="padding:10px 12px;">Pengguna</th>
+
+       <th style="padding:10px 12px;">Discord ID</th>
+
+       <th style="padding:10px 12px;">Masa Aktif S/D</th>
+
+       <th style="padding:10px 12px;">Sisa</th>
+
+       <th style="padding:10px 12px;">Status</th>
+
+       <th style="padding:10px 12px; text-align:right;">Aksi</th>
+
+      </tr>
+
+     </thead>
+
+     <tbody id="admVipTableRows">
+
+      <tr><td colspan="6" style="text-align:center; padding:24px; color:var(--muted);">Memuat data VIP...</td></tr>
+
+     </tbody>
+
+    </table>
+
+   </div>
+
+  </div>
+
+ </div>
+
+
+
+<!-- TAB: HARGA VIP -->
+
+<div id="otab-prices" class="owner-panel hide">
+
+<div class="card">
+
+<div class="l" style="margin-top:0">💰 Atur Harga VIP</div>
+
+<p class="mut" style="font-size:13px; margin:6px 0 16px;">Harga di sini dipakai halaman <b>Buy VIP</b> dan perintah <b>/vip</b> di bot Discord. Setelah disimpan langsung berlaku.</p>
+
+<div id="prRows"></div>
+
+<div class="row" style="margin-top:14px; gap:8px;">
+
+<button type="button" class="btn pri" id="prSave">Simpan Harga</button>
+
+<button type="button" class="btn" id="prAdd">+ Tambah Paket</button>
+
+</div>
+
+<div class="msg" id="prMsg"></div>
+
+</div>
+
+</div>
+
+
+
+ <!-- TAB 2: GANTI QRIS -->
+
+ <div id="otab-qris" class="owner-panel hide">
+
+  <div class="card">
+
+   <div class="l" style="margin-top:0">💳 Upload &amp; Pasang Foto QRIS Baru ke Website</div>
+
+   <p class="mut" style="font-size:13px; margin:6px 0 16px;">Ganti foto kode QRIS yang tampil di halaman <b>Buy VIP</b> secara instan tanpa perlu restart server.</p>
+
+
+
+   <div style="display:flex; gap:24px; flex-wrap:wrap; align-items:flex-start;">
+
+    <div style="background:rgba(0,0,0,0.5); padding:16px; border-radius:16px; border:1px solid rgba(255,255,255,0.08); text-align:center; min-width:220px;">
+
+     <div style="font-size:11px; color:var(--muted); font-weight:700; margin-bottom:10px; letter-spacing:0.5px;">PREVIEW QRIS DI WEB</div>
+
+     <img id="admQrisImgPreview" loading="lazy" src="/static/qris.jpg" alt="QRIS" style="max-height:240px; max-width:240px; border-radius:12px; border:1px solid rgba(255,255,255,0.2); object-fit:contain; background:#fff; display:block; margin:0 auto;">
+
+    </div>
+
+
+
+    <div style="flex:1; min-width:260px;">
+
+     <label class="l" for="admQrisFile">Pilih Gambar QRIS Baru (JPG, PNG, atau WEBP)</label>
+
+     <input type="file" id="admQrisFile" accept="image/jpeg,image/png,image/webp" style="padding:8px;">
+
+     <small class="mut" style="font-size:12px; display:block; margin-top:6px;">Maksimal 5 MB. Begitu disimpan, semua pengunjung web langsung melihat QRIS baru.</small>
+
+     
+
+     <button class="btn pri" id="btnAdmSaveQris" style="margin-top:16px; padding:12px 20px;">
+
+      <svg class="i"><use href="#i-up"/></svg>Simpan &amp; Pasang QRIS Baru ke Web
+
+     </button>
+
+     <div class="msg" id="admQrisMsg"></div>
+
+    </div>
+
+   </div>
+
+  </div>
+
+ </div>
+
+ <!-- TAB 2B: BANNER VERIFY BOT -->
+ <div id="otab-verifybanner" class="owner-panel hide">
+  <div class="card">
+   <div class="l" style="margin-top:0">🛡️ Ganti Foto / GIF Bot Verify Discord</div>
+   <p class="mut" style="font-size:13px; margin:6px 0 16px;">Upload file <b>GIF</b> atau gambar (<b>PNG / JPG / WEBP</b>), atau tempel link gambar. Bot Verify di Discord akan otomatis mengganti banner di channel <b>#VERIFY</b> dalam ~15 detik.</p>
+   <div style="display:flex; gap:24px; flex-wrap:wrap; align-items:flex-start;">
+    <div style="background:rgba(0,0,0,0.5); padding:16px; border-radius:16px; border:1px solid rgba(255,255,255,0.08); text-align:center; min-width:240px;">
+     <div style="font-size:11px; color:var(--muted); font-weight:700; margin-bottom:10px; letter-spacing:0.5px;">PREVIEW BANNER VERIFY</div>
+     <img id="admVerifyImgPreview" loading="lazy" src="https://i.imgur.com/P5WNEzX.png" alt="Banner Verify" style="max-height:220px; max-width:300px; border-radius:12px; border:1px solid rgba(255,255,255,0.2); object-fit:contain; background:#0d0f14; display:block; margin:0 auto;">
+    </div>
+    <div style="flex:1; min-width:260px;">
+     <label class="l" for="admVerifyFile">Upload GIF / Gambar Baru (GIF, PNG, JPG, WEBP)</label>
+     <input type="file" id="admVerifyFile" accept="image/gif,image/png,image/jpeg,image/webp" style="padding:8px;">
+     <label class="l" for="admVerifyUrl" style="margin-top:12px;">Atau Tempel Link GIF / Gambar (Opsional)</label>
+     <input id="admVerifyUrl" placeholder="https://..." autocomplete="off" spellcheck="false">
+     <small class="mut" style="font-size:12px; display:block; margin-top:6px;">Maksimal 8 MB untuk upload file langsung.</small>
+     <button class="btn pri" id="btnAdmSaveVerifyBanner" style="margin-top:16px; padding:12px 20px;">
+      <svg class="i"><use href="#i-up"/></svg>Simpan &amp; Pasang ke Bot Verify
+     </button>
+     <div class="msg" id="admVerifyMsg"></div>
+    </div>
+   </div>
+  </div>
+
+  <div class="card" style="margin-top:16px;">
+   <div class="l" style="margin-top:0">🤖 Ganti Foto / GIF Panel Invite Bot Spoof (Channel 1582764308075651102)</div>
+   <p class="mut" style="font-size:13px; margin:6px 0 16px;">Upload file <b>GIF</b> atau gambar (<b>PNG / JPG / WEBP</b>), atau tempel link gambar. Panel invite bot di channel <b>#1582764308075651102</b> langsung diperbarui saat itu juga.</p>
+   <div style="display:flex; gap:24px; flex-wrap:wrap; align-items:flex-start;">
+    <div style="background:rgba(0,0,0,0.5); padding:16px; border-radius:16px; border:1px solid rgba(255,255,255,0.08); text-align:center; min-width:240px;">
+     <div style="font-size:11px; color:var(--muted); font-weight:700; margin-bottom:10px; letter-spacing:0.5px;">PREVIEW BANNER INVITE BOT</div>
+     <img id="admInviteImgPreview" loading="lazy" src="https://i.imgur.com/P5WNEzX.png" alt="Banner Invite Bot" style="max-height:220px; max-width:300px; border-radius:12px; border:1px solid rgba(255,255,255,0.2); object-fit:contain; background:#0d0f14; display:block; margin:0 auto;">
+    </div>
+    <div style="flex:1; min-width:260px;">
+     <label class="l" for="admInviteFile">Upload GIF / Gambar Baru (GIF, PNG, JPG, WEBP)</label>
+     <input type="file" id="admInviteFile" accept="image/gif,image/png,image/jpeg,image/webp" style="padding:8px;">
+     <label class="l" for="admInviteUrl" style="margin-top:12px;">Atau Tempel Link GIF / Gambar (Opsional)</label>
+     <input id="admInviteUrl" placeholder="https://..." autocomplete="off" spellcheck="false">
+     <small class="mut" style="font-size:12px; display:block; margin-top:6px;">Maksimal 8 MB untuk upload file langsung.</small>
+     <button class="btn pri" id="btnAdmSaveInviteBanner" style="margin-top:16px; padding:12px 20px;">
+      <svg class="i"><use href="#i-up"/></svg>Simpan &amp; Pasang ke Panel Invite Bot
+     </button>
+     <div class="msg" id="admInviteMsg"></div>
+    </div>
+   </div>
+  </div>
+ </div>
+
+ <!-- TAB 3: PESAN OTOMATIS (STICKY) -->
+
+ <div id="otab-reminder" class="owner-panel hide">
+
+  <div class="card">
+
+   <div class="l" style="margin-top:0">💬 Kustomisasi Pesan Sticky Pengingat Bot</div>
+
+   <p class="mut" style="font-size:13px; margin:6px 0 16px;">Pesan ini akan otomatis dikirim oleh bot setiap kali ada yang mengirim chat di channel tertentu, dan pesan sebelumnya otomatis dihapus agar channel tetap bersih &amp; tidak banjir spam.</p>
+
+
+
+   <label class="l" for="admStickyText">Teks Pesan Bot Otomatis (Mendukung Markdown Discord: **bold**, /command, emoji)</label>
+
+   <textarea id="admStickyText" style="min-height:100px; font-family:'JetBrains Mono',monospace; font-size:13px;" placeholder="Masukkan teks bot otomatis..."></textarea>
+
+
+
+   <div style="margin-top:14px; background:rgba(0,0,0,0.4); border:1px solid rgba(255,255,255,0.08); border-radius:12px; padding:14px;">
+
+    <div style="font-size:11px; font-weight:700; color:var(--muted); margin-bottom:8px;">👁️ LIVE PREVIEW DI DISCORD</div>
+
+    <div id="admStickyPreview" style="font-size:13px; color:#e2e8f0; line-height:1.6; white-space:pre-wrap;">(Memuat preview...)</div>
+
+   </div>
+
+
+
+   <div style="margin-top:16px;">
+
+    <div class="l" style="margin-bottom:8px;">📌 Aktif di 3 Channel Resmi:</div>
+
+    <div style="display:flex; flex-wrap:wrap; gap:8px;">
+
+     <span class="chip">🎵 #『🎵』・𝐁𝐘𝐏𝐀𝐒-𝐀𝐔𝐃𝐈𝐎</span>
+
+     <span class="chip">🆔 #『🆔』・𝐒𝐏𝐎𝐎𝐅-𝐌𝐔𝐋𝐓𝐈-𝐈𝐃</span>
+
+     <span class="chip">💬 #『💬』・𝐆𝐄𝐍𝐄𝐑𝐀𝐋-𝐂𝐇𝐀𝐓</span>
+
+    </div>
+
+   </div>
+
+
+
+   <div class="row" style="margin-top:16px; gap:8px;">
+
+    <button class="btn pri" id="btnAdmSaveSticky"><svg class="i"><use href="#i-paste"/></svg>Simpan Perubahan Teks</button>
+
+    <button class="btn" id="btnAdmReloadSticky">↺ Muat Ulang</button>
+
+   </div>
+
+   <div class="msg" id="admStickyMsg"></div>
+
+  </div>
+
+ </div>
+
+
+
+ <!-- TAB 4: BROADCAST ANNOUNCEMENT -->
+
+ <div id="otab-broadcast" class="owner-panel hide">
+
+  <div class="card">
+
+   <div class="l" style="margin-top:0">📢 Broadcast Pengumuman Resmi (#announcement)</div>
+
+   <p class="mut" style="font-size:13px; margin:6px 0 16px;">Kirim pengumuman resmi langsung ke channel <code style="color:var(--accent,#00e5ff)">#announcement</code> dengan embed hitam stealth keren dan mention @everyone otomatis.</p>
+
+
+
+   <div style="margin-bottom:14px;">
+
+    <label class="l">⚡ Template Cepat Siap Pakai:</label>
+
+    <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:6px;">
+
+     <button type="button" class="btn" id="btnTplMaint" style="font-size:12px; padding:6px 12px;">🛠️ Maintenance Server</button>
+
+     <button type="button" class="btn" id="btnTplPromo" style="font-size:12px; padding:6px 12px;">🎉 Event / Diskon VIP</button>
+
+     <button type="button" class="btn" id="btnTplRules" style="font-size:12px; padding:6px 12px;">📜 Aturan &amp; Info Penting</button>
+
+     <button type="button" class="btn" id="btnTplGeneral" style="font-size:12px; padding:6px 12px;">📢 Pengumuman Umum</button>
+
+    </div>
+
+   </div>
+
+
+
+   <label class="l" for="admBcastTitleInput">Judul Pengumuman (Header Embed)</label>
+
+   <input id="admBcastTitleInput" value="📢 PENGUMUMAN RESMI • MCHLERN STUDIO" placeholder="Contoh: 📢 PENGUMUMAN RESMI • MCHLERN STUDIO">
+
+
+
+   <label class="l" for="admBcastBodyInput" style="margin-top:12px;">Isi Pesan Pengumuman (Mendukung Markdown Discord: **tebal**, &gt; quote, backtick)</label>
+
+   <textarea id="admBcastBodyInput" style="min-height:160px; font-family:'JetBrains Mono',monospace; font-size:13px;" placeholder="Tulis isi pengumuman di sini..."></textarea>
+
+
+
+   <div style="display:flex; align-items:center; gap:10px; margin-top:14px;">
+
+    <label class="sw" style="margin:0"><input type="checkbox" id="admBcastEveryoneCheck" checked><i></i></label>
+
+    <span style="font-size:13px; font-weight:600; color:#fff;">Sertakan Tag <code>@everyone</code> otomatis</span>
+
+   </div>
+
+
+
+   <div style="margin-top:16px; background:#08080c; border:1px solid rgba(255,255,255,0.08); border-radius:12px; padding:14px;">
+
+    <div style="font-size:11px; font-weight:700; color:var(--muted); margin-bottom:8px;">👁️ LIVE PREVIEW EMBED DISCORD (STEALTH BLACK)</div>
+
+    <div id="admBcastTagView" style="font-size:12px; font-weight:600; color:#94a3b8; margin-bottom:8px;">@everyone 📢 **PENGUMUMAN RESMI TELAH DITERBITKAN!**</div>
+
+    <div style="background:#000000; border-left:4px solid #3b82f6; border-radius:6px; padding:14px 16px; box-shadow:0 4px 20px rgba(0,0,0,0.5);">
+
+     <div id="admBcastTitleView" style="font-size:15px; font-weight:700; color:#ffffff; margin-bottom:8px;">📢 PENGUMUMAN RESMI • MCHLERN STUDIO</div>
+
+     <div id="admBcastBodyView" style="font-size:13px; color:#e2e8f0; line-height:1.6; white-space:pre-wrap;">(Isi pengumuman akan tampil di sini...)</div>
+
+     <div style="margin-top:12px; font-size:11px; color:#64748b; border-top:1px solid rgba(255,255,255,0.06); padding-top:6px;">
+
+      MCHLERN STUDIO • Official Announcement Center
+
+     </div>
+
+    </div>
+
+   </div>
+
+
+
+   <div class="row" style="margin-top:16px;">
+
+    <button class="btn pri" id="btnAdmSendBroadcast"><svg class="i"><use href="#i-eye"/></svg>Terbitkan Pengumuman (@everyone)</button>
+
+   </div>
+
+   <div class="msg" id="admBcastMsg"></div>
+
+  </div>
+
+ </div>
+
+
+
+ <!-- TAB 5: UPDATE LOG -->
+
+ <div id="otab-changelog" class="owner-panel hide">
+
+  <div class="card">
+
+   <div class="l" style="margin-top:0">🚀 Broadcast Log Update Resmi ke Discord (@everyone)</div>
+
+   <p class="mut" style="font-size:13px; margin:6px 0 16px;">Kirim pengumuman pembaruan sistem langsung ke channel <code style="color:var(--accent,#00e5ff)">#1582426812808429601</code> dengan tag @everyone.</p>
+
+
+
+   <label class="l" for="admLogInput">Isi Log Update</label>
+
+   <textarea id="admLogInput" style="min-height:220px; font-family:'JetBrains Mono',monospace; font-size:12.5px;"></textarea>
+
+
+
+   <div class="row" style="margin-top:14px; justify-content:space-between; flex-wrap:wrap; gap:10px;">
+
+    <button class="btn" id="btnAdmResetLogTemplate">↺ Reset ke Template Resmi</button>
+
+    <button class="btn pri" id="btnAdmSendLogUpdate"><svg class="i"><use href="#i-repeat"/></svg>Kirim ke Channel Update (@everyone)</button>
+
+   </div>
+
+   <div class="msg" id="admLogSendMsg"></div>
+
+  </div>
+
+ </div>
+
+
+
+ <!-- TAB 6: LUA OBFUSCATOR -->
+
+ <div id="otab-lua" class="owner-panel hide">
+
+  <div class="card">
+
+   <div class="l" style="margin-top:0">🛡️ Luau Script Obfuscator &amp; Cleaner Engine</div>
+
+   <p class="mut" style="font-size:13px; margin:6px 0 16px;">Kunci script Roblox Luau dengan enkripsi tingkat tinggi &amp; anti-tamper atau rapikan script yang minified.</p>
+
+
+
+   <label class="l" for="admLuaIn">Source Code Script Lua (Input)</label>
+
+   <textarea id="admLuaIn" style="min-height:160px; font-family:'JetBrains Mono',monospace; font-size:12.5px;" placeholder="print('Hello from MCHLERN STUDIO!')"></textarea>
+
+
+
+   <div class="row" style="margin-top:12px; gap:8px; flex-wrap:wrap;">
+
+    <button class="btn pri" id="btnAdmDoObfuscate"><svg class="i"><use href="#i-shield"/></svg>🛡️ Obfuscate Script (Enkripsi Kuat)</button>
+
+    <button class="btn" id="btnAdmDoBeautify"><svg class="i"><use href="#i-spark"/></svg>🧹 Beautify / Rapikan Script</button>
+
+    <button class="btn" id="btnAdmDoClearLua">Bersihkan</button>
+
+   </div>
+
+   <div class="msg" id="admLuaStatusMsg"></div>
+
+
+
+   <label class="l" for="admLuaOut" style="margin-top:16px;">Hasil Script (Output)</label>
+
+   <textarea id="admLuaOut" readonly style="min-height:160px; font-family:'JetBrains Mono',monospace; font-size:12px; background:rgba(0,0,0,0.4);" placeholder="Hasil script yang telah dienkripsi atau dirapikan akan tampil di sini..."></textarea>
+
+   
+
+   <div class="row" style="margin-top:10px;">
+
+    <button class="btn" id="btnAdmDoCopyLua"><svg class="i"><use href="#i-copy"/></svg>Salin Script ke Clipboard</button>
+
+   </div>
+
+  </div>
+
+ </div>
+
+ <div id="otab-freeassets" class="owner-panel hide"></div>
+
+ <div id="otab-servers" class="owner-panel hide">
+  <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 16px;">
+   <div class="card" style="padding: 16px; text-align: center;">
+    <div class="mut" style="font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Total Server</div>
+    <div id="admBotStatGuilds" style="font-size: 26px; font-weight: 800; color: var(--ink, #111); margin-top: 4px;">0</div>
+   </div>
+   <div class="card" style="padding: 16px; text-align: center;">
+    <div class="mut" style="font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Total Member (Semua Server)</div>
+    <div id="admBotStatMembers" style="font-size: 26px; font-weight: 800; color: #10b981; margin-top: 4px;">0</div>
+   </div>
+   <div class="card" style="padding: 16px; text-align: center;">
+    <div class="mut" style="font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">Bot Aktif</div>
+    <div id="admBotStatTag" style="font-size: 15px; font-weight: 700; color: #60a5fa; margin-top: 10px;">-</div>
+   </div>
+  </div>
+
+  <div class="card" style="margin-bottom: 16px;">
+   <div class="l" style="margin-top:0">🔗 Link Invite Bot Discord (Publik)</div>
+   <p class="mut" style="margin: 4px 0 10px; font-size: 13px;">Bagikan link ini agar user lain bisa meng-invite bot ke server mereka. Kuota &amp; status VIP tetap mengikuti akun Discord masing-masing user secara global di semua server.</p>
+   <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+    <input id="admBotInviteUrl" readonly placeholder="Memuat link invite..." style="flex:1; min-width:240px; font-family:'JetBrains Mono',monospace; font-size:12px;">
+    <button type="button" class="btn" id="btnAdmCopyInvite"><svg class="i"><use href="#i-copy"/></svg>Salin Link</button>
+    <a id="btnAdmOpenInvite" href="#" target="_blank" rel="noopener noreferrer" class="btn acc">Buka Invite</a>
+   </div>
+  </div>
+
+  <div class="card">
+   <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:12px;">
+    <div class="l" style="margin:0">🌐 Daftar Server Tempat Bot Berada</div>
+    <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+     <input id="admBotGuildSearch" placeholder="Cari nama atau ID server..." style="min-width:200px;">
+     <button type="button" class="btn sm" id="btnAdmRefreshGuilds"><svg class="i"><use href="#i-repeat"/></svg>Refresh</button>
+    </div>
+   </div>
+   <div style="overflow-x:auto;">
+    <table style="width:100%; border-collapse:collapse; font-size:13px;">
+     <thead>
+      <tr style="border-bottom:1px solid rgba(255,255,255,0.1); text-align:left; color:var(--muted);">
+       <th style="padding:10px 8px;">Server</th>
+       <th style="padding:10px 8px;">Server ID</th>
+       <th style="padding:10px 8px;">Member</th>
+       <th style="padding:10px 8px;">Link Server</th>
+       <th style="padding:10px 8px;">Owner ID</th>
+       <th style="padding:10px 8px;">Masuk</th>
+       <th style="padding:10px 8px; text-align:right;">Aksi</th>
+      </tr>
+     </thead>
+     <tbody id="admBotGuildRows">
+      <tr><td colspan="7" style="text-align:center; padding:20px; color:var(--muted);">Klik Refresh untuk memuat daftar server.</td></tr>
+     </tbody>
+    </table>
+   </div>
+  </div>
+ </div>
+
+ <div id="otab-dcchat" class="owner-panel hide">
+  <div class="card">
+   <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:12px;">
+    <div>
+     <div class="l" style="margin:0">💬 Chat Masuk Bot Discord (DM &amp; Mention / Link Server)</div>
+     <p class="mut" style="margin:4px 0 0; font-size:12.5px;">Baca chat DM atau mention ke bot, balas langsung dari web, dan cek link <code>discord.gg</code> yang dibagikan user. (Catatan: akun bot Discord hanya bisa masuk ke server jika admin server tujuan klik link invite OAuth2 bot).</p>
+    </div>
+    <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+     <select id="admDcChatFilter" style="padding:8px 10px; border-radius:10px;">
+      <option value="all">Semua Chat</option>
+      <option value="dm">DM Saja</option>
+      <option value="invite">Ada Link Discord</option>
+     </select>
+     <button type="button" class="btn sm" id="btnAdmRefreshDcChat"><svg class="i"><use href="#i-repeat"/></svg>Refresh</button>
+    </div>
+   </div>
+   <div id="admDcChatList" style="display:flex; flex-direction:column; gap:10px;">
+    <div class="mut" style="text-align:center; padding:24px;">Memuat chat masuk bot Discord...</div>
+   </div>
+  </div>
+ </div>
+
+</section>
+
+
+
+<section id="p-toolbox" class="page hide">
+
+ <div class="ph">
+
+  <span class="eyebrow">Roblox Marketplace</span>
+
+  <h1>Toolbox PC</h1>
+
+  <p class="mut">Cari Model, Mesh, Decal, atau Audio dari katalog Roblox. Tampilan grid ala Shopee dengan 1-tap Salin ID!</p>
+
+ </div>
+
+
+
+ <div class="card">
+
+  <div class="seg" id="tbCatSeg">
+
+   <button class="on" data-cat="10"><svg class="i"><use href="#i-box"/></svg>Model</button>
+
+   <button data-cat="4"><svg class="i"><use href="#i-gem"/></svg>Mesh</button>
+
+   <button data-cat="13"><svg class="i"><use href="#i-image"/></svg>Decal</button>
+
+   <button data-cat="3"><svg class="i"><use href="#i-music"/></svg>Audio</button>
+
+  </div>
+
+  
+
+  <div style="display:flex;gap:8px;">
+
+   <input id="tbQuery" placeholder="Cari asset (contoh: car, anime, sword, lofi)..." autocomplete="off" spellcheck="false">
+
+   <button class="btn pri" id="tbSearchBtn" style="white-space:nowrap;"><svg class="i"><use href="#i-eye"/></svg>Cari</button>
+
+  </div>
+
+ </div>
+
+
+
+ <div id="tbLoading" class="card hide" style="text-align:center;padding:30px;">
+
+  <div class="pbar run" style="margin-bottom:12px;"><i style="width:100%"></i></div>
+
+  <div class="mut">Sedang mencari asset dari Roblox Toolbox...</div>
+
+ </div>
+
+
+
+ <div id="tbResultsContainer">
+
+  <div class="shopee-grid" id="tbGrid"></div>
+
+  <div class="row" id="tbPagination" style="margin-top:18px;justify-content:center;gap:12px;">
+
+   <button class="btn" id="tbPrevBtn" disabled><svg class="i"><use href="#i-arrow"/></svg>Sebelumnya</button>
+
+   <span id="tbPageLabel" style="font-weight:700;font-size:14px;display:flex;align-items:center;">Halaman 1</span>
+
+   <button class="btn" id="tbNextBtn">Selanjutnya<svg class="i" style="transform:rotate(180deg)"><use href="#i-arrow"/></svg></button>
+
+  </div>
+
+ </div>
+
+</section>
+
+<section id="p-avaid" class="page hide">
+
+ <div class="ph">
+
+  <span class="eyebrow">Roblox Avatar Finder</span>
+
+  <h1>AVA ID</h1>
+
+  <p class="mut">Cari pemain Roblox dengan avatar keren berdasarkan kategori. 1-tap salin Username &amp; ID!</p>
+
+ </div>
+
+ <div class="card">
+
+  <div class="seg" id="avaCatSeg" style="display:flex;flex-wrap:wrap;gap:6px;">
+
+   <button class="on" data-acat="cewe">👩 Cewe</button>
+
+   <button data-acat="cowo">👨 Cowo</button>
+
+  </div>
+
+  <div style="display:flex;gap:8px;margin-top:10px;">
+
+   <input id="avaQuery" placeholder="Cari username / kata kunci (opsional)..." autocomplete="off" spellcheck="false">
+
+   <button class="btn pri" id="avaSearchBtn" style="white-space:nowrap;"><svg class="i"><use href="#i-eye"/></svg>Cari</button>
+
+  </div>
+
+ </div>
+
+ <div id="avaLoading" class="card hide" style="text-align:center;padding:30px;">
+
+  <div class="pbar run" style="margin-bottom:12px;"><i style="width:100%"></i></div>
+
+  <div class="mut">Sedang menyaring pemain dengan avatar keren...</div>
+
+ </div>
+
+ <div id="avaResultsContainer">
+
+  <div class="shopee-grid" id="avaGrid"></div>
+
+  <div class="row" id="avaPagination" style="margin-top:18px;justify-content:center;gap:12px;">
+
+   <button class="btn" id="avaPrevBtn" disabled><svg class="i"><use href="#i-arrow"/></svg>Sebelumnya</button>
+
+   <span id="avaPageLabel" style="font-weight:700;font-size:14px;display:flex;align-items:center;">Halaman 1</span>
+
+   <button class="btn" id="avaNextBtn">Selanjutnya<svg class="i" style="transform:rotate(180deg)"><use href="#i-arrow"/></svg></button>
+
+  </div>
+
+ </div>
+
+</section>
+
+</main>
+
+
+
+<div class="nav-shade" id="navShade" aria-hidden="true"></div>
+
+<nav class="side-drawer" id="nav" aria-label="Navigasi utama">
+
+ <button class="dr-x" id="navClose" type="button" aria-label="Ciutkan menu"><svg class="i"><use href="#i-chev"/></svg></button>
+
+ <div class="dr-head"><span class="sb-mark"><span class="logo" role="img" aria-label="MCHLERN STUDIO"></span></span><span class="sb-name"><b>MCHLERN STUDIO</b><small>Asset workspace</small></span></div>
+
+ <div class="sb-find" id="sbFind"><svg class="i"><use href="#i-search"/></svg><input id="navQ" type="search" placeholder="Cari menu" aria-label="Cari menu" autocomplete="off"><kbd>Ctrl K</kbd></div>
+
+ <div class="sb-list" id="sbList">
+
+ <div class="dr-lbl">Utama</div>
+
+ <button data-go="home" class="on"><svg class="i"><use href="#i-home"/></svg><span>Beranda</span></button>
+
+ <button data-go="spoof"><svg class="i"><use href="#i-repeat"/></svg><span>Spoof &amp; Script</span></button>
+
+ <button data-go="upload"><svg class="i"><use href="#i-up"/></svg><span>Upload &amp; Audio</span></button>
+
+<button data-go="history"><svg class="i"><use href="#i-clock"/></svg><span>History Upload</span></button>
+
+ <button data-go="grant"><svg class="i"><use href="#i-spark"/></svg><span>Grant Animasi &amp; Audio</span></button>
+
+ <button data-go="freeassets"><svg class="i"><use href="#i-box"/></svg><span>ASSET MXM</span></button>
+
+ <button data-go="toolbox"><svg class="i"><use href="#i-box"/></svg><span>Toolbox PC</span></button>
+
+ <button data-go="avaid"><svg class="i"><use href="#i-user"/></svg><span>AVA ID</span></button>
+
+ <div class="dr-lbl">Akun</div>
+
+ <button data-go="setup"><svg class="i"><use href="#i-key"/></svg><span>Setup Roblox</span></button>
+
+ <button data-go="buy"><svg class="i"><use href="#i-cart"/></svg><span>Buy VIP</span></button>
+
+ <button data-go="vip"><svg class="i"><use href="#i-gem"/></svg><span>VIP</span></button>
+
+ <button data-go="owner" id="ownBtn" class="hide"><svg class="i"><use href="#i-shield"/></svg><span>Owner</span></button>
+
+ <div class="sb-none hide" id="sbNone">Menu tidak ditemukan</div>
+
+ </div>
+
+ <button class="sb-th" id="navTheme" type="button" role="switch" aria-checked="true"><svg class="i"><use href="#i-moon"/></svg><span>Mode gelap</span><i class="sb-sw"></i></button>
+
+ <button class="dr-acc" id="navAcc" type="button"><span class="dr-av" id="navAv"><svg class="i"><use href="#i-user"/></svg></span><span class="dr-tx"><b id="navName">Belum terhubung</b><small id="navSub">Ketuk untuk masuk</small></span></button>
+
+</nav>
+
+
+
+<div class="shade hide" id="gate"><div class="sheet"><div class="gi"><svg class="i"><use href="#i-lock"/></svg></div><h3>Sign in dulu</h3><p>Halaman ini hanya bisa dibuka setelah sign in dengan Discord.</p>
+
+ <a class="btn pri blk" href="/auth/discord"><svg class="i"><use href="#i-login"/></svg>Sign in dengan Discord</a><button class="btn blk" id="gateX" style="margin-top:8px">Nanti saja</button></div></div>
+
+<div class="lock hide" id="maint" role="alertdialog" aria-modal="true" aria-labelledby="maintT"><div class="lock-card"><div class="lock-ic"><svg class="i"><use href="#i-wrench"/></svg></div><h2 id="maintT">Sedang maintenance</h2><p id="maintMsg">Website sedang maintenance. Silakan kembali lagi nanti.</p>
+
+ <div class="row"><button class="btn pri" id="maintReload"><svg class="i"><use href="#i-repeat"/></svg>Muat ulang</button><a class="btn hide" id="maintOwn" href="/auth/discord"><svg class="i"><use href="#i-login"/></svg>Login owner</a></div></div></div>
+
+<div class="lock hide" id="banned" role="alertdialog" aria-modal="true" aria-labelledby="banT"><div class="lock-card"><div class="lock-ic"><svg class="i"><use href="#i-ban"/></svg></div><h2 id="banT">Akunmu diblokir</h2><p id="banReason"></p><p>Kalau menurutmu ini keliru, hubungi owner.</p>
+
+ <a class="btn wa blk" id="banWa" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"/></svg>Hubungi owner</a><button class="btn blk" id="banOut" style="margin-top:8px"><svg class="i"><use href="#i-logout"/></svg>Keluar</button></div></div>
+
+<div id="toast" role="status"></div>
+
+<nav class="tabbar" id="tabbar" aria-label="Menu bawah">
+
+ <button data-go="home" class="on"><svg class="i"><use href="#i-home"/></svg><span>Beranda</span></button>
+
+ <button data-go="spoof"><svg class="i"><use href="#i-repeat"/></svg><span>Spoof</span></button>
+
+ <button data-go="toolbox"><svg class="i"><use href="#i-box"/></svg><span>Toolbox</span></button>
+
+ <button data-go="upload"><svg class="i"><use href="#i-up"/></svg><span>Upload</span></button>
+
+ <button id="tbMenu" type="button"><svg class="i"><use href="#i-user"/></svg><span>Menu</span></button>
+
+</nav>
+
+<script src="/static/app.js?v=69"></script><script src="/static/free-assets.js?v=7"></script><script src="/static/tabbar.js?v=1"></script><link rel="stylesheet" href="/static/mesh.css?v=6"><script src="/static/mesh-engine.js?v=7"></script><script src="/static/mesh-textured.js?v=4"></script><script src="/static/mesh.js?v=14"></script><script src="/static/side.js?v=4"></script><script src="/static/tema.js?v=1"></script><script src="/static/anim.js?v=4"></script><script src="/static/replace.js?v=3"></script><script src="/static/prices.js?v=1"></script>
+<!-- skin Ink & Volt + animasi Motion (hapus 3 baris ini untuk kembali ke tampilan lama) -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Geist+Mono:wght@400..700&display=swap"><link rel="stylesheet" href="/static/skin.css?v=8">
+<script src="/static/motion.min.js?v=15.0.2"></script><script src="/static/skin.js?v=9"></script>
+<!-- local: Turnstile sitekey only works on the original domain; auto-dismiss the verify overlay -->
+<script>(function(){var sc=document.getElementById('ts-screen');if(!sc)return;function hide(){sc.style.opacity='0';sc.style.transition='opacity .3s';setTimeout(function(){sc.classList.add('hide');sc.style.display='none'},320)}try{sessionStorage.setItem('ts_verified','1')}catch(e){}hide()})();</script>
+
+</body></html>
+
